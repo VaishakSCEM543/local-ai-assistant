@@ -6,8 +6,7 @@ This repository documents the deployment, architecture, troubleshooting, and lea
 
 ## Demo
 
-![Local AI Assistant running with Llama 3 in Open WebUI](<img width="1920" height="1077" alt="Screenshot from 2026-12-25 23-32-03" src="https://github.com/user-attachments/assets/32b8eaa0-d150-4b67-932a-3b1813a406fe" />
-)
+![Local AI Assistant running with Llama 3 in Open WebUI](https://github.com/user-attachments/assets/32b8eaa0-d150-4b67-932a-3b1813a406fe)
 
 ## What it does
 
