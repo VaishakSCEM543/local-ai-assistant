@@ -8,7 +8,7 @@ This repository documents the deployment, architecture, troubleshooting, and lea
 
 ![Local AI Assistant running with Llama 3 in Open WebUI](https://github.com/user-attachments/assets/32b8eaa0-d150-4b67-932a-3b1813a406fe)
 
-## What it does
+## What it does 
 
 - Runs the Llama 3 model through the local Ollama runtime.
 - Provides a browser-based chat interface through Open WebUI.
