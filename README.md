@@ -4,6 +4,9 @@ A self-hosted chat environment for running a large language model locally on Ubu
 
 This repository documents the deployment, architecture, troubleshooting, and learning notes for the system. It is a deployment and integration project: Llama 3 is a pretrained model; this project does **not** train a model from scratch.
 
+![Uploading Screenshot from 2026-12-25 23-32-03.png…]()
+
+
 ## What it does
 
 - Runs the Llama 3 model through the local Ollama runtime.
