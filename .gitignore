@@ -1,0 +1,45 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+.webui_secret_key
+
+# Databases, logs, exports, and local application data
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.log
+*backup*.db
+chat-exports/
+
+# Model files and caches (do not commit model weights)
+models/
+ollama/
+.cache/
+huggingface/
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+
+
+
+# Archives and model weights
+*.zip
+*.tar
+*.tar.gz
+*.gguf
+*.safetensors
