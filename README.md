@@ -4,15 +4,17 @@ A self-hosted chat environment for running a large language model locally on Ubu
 
 This repository documents the deployment, architecture, troubleshooting, and learning notes for the system. It is a deployment and integration project: Llama 3 is a pretrained model; this project does **not** train a model from scratch.
 
-![Uploading Screenshot from 2026-12-25 23-32-03.png…]()
+## Demo
 
+![Local AI Assistant running with Llama 3 in Open WebUI](<img width="1920" height="1077" alt="Screenshot from 2026-12-25 23-32-03" src="https://github.com/user-attachments/assets/32b8eaa0-d150-4b67-932a-3b1813a406fe" />
+)
 
 ## What it does
 
 - Runs the Llama 3 model through the local Ollama runtime.
 - Provides a browser-based chat interface through Open WebUI.
-- Uses the local Ollama API for model inference when configured as described here.
-- Records the setup process and the issues encountered while getting it working.
+- Uses the local Ollama API for model inference.
+- Documents the setup process and troubleshooting experience.
 
 Internet access is needed to install software and download the model. After the model is downloaded, local inference can run without an internet connection. Optional Open WebUI features and external integrations may still use network services.
 
